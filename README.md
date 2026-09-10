@@ -560,15 +560,35 @@ Stated plainly, because they determine how the numbers above should be read.
 
 ## 15. References
 
+Jiang, J., Khan, A., Shailja, S. et al. *Segmentation, tracking, and sub-cellular feature extraction in 3D time-lapse images.*
+
+Amarteifio, S., Fallesen, T., Pruessner, G. et al. *A random-sampling approach to track cell divisions in time-lapse fluorescence microscopy.* Plant Methods 17, 25 (2021).
+
+A. Paturkar, G. S. Gupta and D. Bailey, *Plant Trait Segmentation for Plant Growth Monitoring,* 2020 35th International Conference on Image and Vision Computing New Zealand (IVCNZ), Wellington, New Zealand, 2020, pp. 1-6.
+
+Preibisch, S. et al. (2010). *Software for bead-based registration of selective plane illumination microscopy data.* Nature Methods. (Reference for the descriptor-and-RANSAC registration strategy examined in the early phase.)
+
+Tanzeel U. Rehman, et al. *Automated leaf movement tracking in time-lapse imaging for plant phenotyping* Computers and Electronics in Agriculture, Volume 175, 2020, 105623.
+
 Islam, M. et al. (2023). *Learning Deformable 3D Graph Similarity to Track Plant Cells in Unregistered Time-Lapse Images.* IEEE/ACM Transactions on Computational Biology and Bioinformatics. arXiv:2309.11157.
 
-Flamary, R. et al. *POT: Python Optimal Transport.* Journal of Machine Learning Research.
+Chentao Wen, Takuya Miura, S. et al. *3DeeCellTracker, a deep learning-based pipeline for segmenting and tracking cells in 3D time lapse images* eLife 10:e59187.
 
-Bragantini, J. et al. *Ultrack: large-scale cell tracking under segmentation uncertainty.* (Evaluated for the next phase.)
+Y. Song et al., *Accurate Tracking of Arabidopsis Root Cortex Cell Nuclei in 3D Time-Lapse Microscopy Images Based on Genetic Algorithm.*
+
+Yasrab, R.; Zhang, J.; Smyth, P.; Pound, M.P. *Predicting Plant Growth from Time-Series Data Using Deep Learning.* Remote Sens. 2021, 13, 331.
+
+Mao, Y., Liu, H., Wang, Y. et al. *A deep learning approach to track Arabidopsis seedlings’ circumnutation from time-lapse videos.* Plant Methods 19, 18 (2023).
 
 Gallusser, B. and Weigert, M. *Trackastra: transformer-based cell tracking for live-cell microscopy.* (Evaluated for the next phase.)
 
-Preibisch, S. et al. (2010). *Software for bead-based registration of selective plane illumination microscopy data.* Nature Methods. (Reference for the descriptor-and-RANSAC registration strategy examined in the early phase.)
+Bragantini, J. et al. *Ultrack: large-scale cell tracking under segmentation uncertainty.*
+
+Bragantini, J., Theodoro, I., Zhao, X. et al. *Ultrack: pushing the limits of cell tracking across biological scales.*
+
+Flamary, R. et al. *POT: Python Optimal Transport.* Journal of Machine Learning Research.
+
+
 
 ---
 
